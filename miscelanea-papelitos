@@ -1,0 +1,17 @@
+https://github.com/bohorquezjose595-web/Programa-git.git
+git init
+git init
+git remote add github https://github.com/tuusuario/Programa-git.git
+git remote -v
+
+
+git add .
+git commit -m "Primer commit del proyecto Miscelanea Papelitos"
+git push github master
+
+
+cat > kotlin.txt
+git add .
+git commit -m "Añadido datos."
+git push origin master
+
